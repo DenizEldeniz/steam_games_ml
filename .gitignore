@@ -1,0 +1,40 @@
+# --- Veri ---
+# Ham veri 500 MB civarında (GitHub sınırı 100 MB); data/ içindekiler
+# notebook'lar sırayla çalıştırılınca yeniden üretilir.
+data/
+*.csv
+*.json
+*.parquet
+
+# --- Eğitilmiş modeller ---
+models/
+*.pkl
+*.joblib
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Sanal ortamlar ve gizli ayarlar ---
+.venv/
+venv/
+env/
+.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Editör ---
+.vscode/
+.idea/
+
+# --- İşletim sistemi ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Geçici dosyalar ---
+*.log
+*.tmp
+~$*
