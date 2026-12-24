@@ -124,9 +124,9 @@ for nb in 0*.ipynb; do jupyter nbconvert --to notebook --execute --inplace "$nb"
 
 | Rol | Sorumluluk | Notebook'lar |
 |---|---|---|
-| Student 1 | Veri kalitesi, MVI, scaling, sentetik veri, sözlü sunum | 01-04, 07 |
-| Student 2 | Perceptron, GBDT, Optuna, CV, kod savunması | 05 |
-| Student 3 | TabNet ve tüm diagnostik grafikler, kod savunması | 06 |
+| Deniz Eldeniz | Veri kalitesi, MVI, scaling, sentetik veri, sözlü sunum | 01-04, 07 |
+| Aysima Bozoğlu | Perceptron, GBDT, Optuna, CV, kod savunması | 05 |
+| Elif Nur Yaygın | TabNet ve tüm diagnostik grafikler, kod savunması | 06 |
 
 ## Yapay zeka kullanımı
 
